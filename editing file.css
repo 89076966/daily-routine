@@ -1,0 +1,136 @@
+body{
+	margin:0;
+	padding:0;
+	background-color:teal;
+}
+ul {
+	list-style-type:none;
+}
+ul {
+	margin:0;
+	padding:0;
+	text-align:left;
+}
+ul li{
+	display:inline-block;
+	padding:10px;
+}
+ul li{
+	background-color:grey;
+	color:white;
+	font-size:30px;
+	font-family:News706 BT;
+	text-align:center;
+}
+ul li:hover{
+	background-color:blue;
+	color:white;
+}
+.a {
+	display:none;
+}
+ul li:hover .a {
+	display:block;
+	position:absolute;
+	margin-top:10px;
+	margin-left:-10px;
+}
+.a ul{
+	margin:0;
+	padding:0;
+}
+.a ul li{
+	display:block;
+}
+.b{
+	display:none;
+}
+.a ul li:hover .b{
+	display:block;
+	position:absolute;
+	margin-left:392px;
+	margin-top:-1.2cm;
+}
+.b ul{
+	margin:0;
+	padding:0;
+}
+.c{
+	display:none;
+}
+.a ul li:hover .c{
+	display:block;
+	position:absolute;
+	margin-left:392px;
+	margin-top:-1.2cm;
+}
+.c ul{
+	margin:0;
+	padding:0;
+}
+.d{
+	display:none;
+}
+.a ul li:hover .d{
+	display:block;
+	position:absolute;
+	margin-left:392px;
+	margin-top:-1.2cm;
+}
+.d ul{
+	margin:0;
+	padding:0;
+}
+.e{
+	display:none;
+}
+.a ul li:hover .e{
+	display:block;
+	position:absolute;
+	margin-left:392px;
+	margin-top:-1.2cm;
+}
+.e ul{
+	margin:0;
+	padding:0;
+}
+.f{
+	display:none;
+}
+.a ul li:hover .f{
+	display:block;
+	position:absolute;
+	margin-left:392px;
+	margin-top:-1.2cm;
+}
+.f ul{
+	margin:0;
+	padding:0;
+}
+.g{
+	display:none;
+}
+.a ul li:hover .g{
+	display:block;
+	position:absolute;
+	margin-left:392px;
+	margin-top:-1.2cm;
+}
+.g ul{
+	margin:0;
+	padding:0;
+}
+.h{
+	display:none;
+}
+.a ul li:hover .h{
+	display:block;
+	position:absolute;
+	margin-left:392px;
+	margin-top:-1.2cm;
+	text-align:justify;
+}
+.h ul{
+	margin:0;
+	padding:0;
+}
